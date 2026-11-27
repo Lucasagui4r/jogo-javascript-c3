@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feira de pares</title>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="etiqueta">Banca de frutas · Jogo da memória</p>
+      <h1>Feira de pares</h1>
+      <p>Descubra onde estão as frutas iguais. Complete a banca em até 12 jogadas.</p>
+    </header>
+
+    <details open>
+      <summary>Como jogar</summary>
+      <p>Vire duas cartas por jogada. Frutas iguais ficam abertas; as diferentes voltam a ficar escondidas. Encontre os seis pares em até 12 jogadas. Use o mouse, toque na tela ou navegue com Tab e Enter.</p>
+    </details>
+
+    <div class="painel">
+      <button type="button" id="iniciar">Começar partida</button>
+      <span id="placar">0/6 pares · 0/12 jogadas</span>
+    </div>
+    <p id="aviso" role="status">A banca está pronta para abrir.</p>
+    <div id="tabuleiro" role="group" aria-label="Cartas da banca"></div>
+  </main>
+</body>
+</html>
