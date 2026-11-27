@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7f1dd;
+  color: #233a29;
+  font: 1rem/1.55 system-ui, sans-serif;
+}
+
+main {
+  width: min(42rem, calc(100% - 2rem));
+  margin: 2rem auto;
+}
+
+header {
+  border-top: 0.6rem solid #245637;
+}
+
+.etiqueta {
+  color: #66421f;
+  font-weight: 700;
+}
+
+h1 {
+  margin: 0;
+  font: bold clamp(2.5rem, 9vw, 4.8rem)/1 Georgia, serif;
+}
+
+details {
+  padding: 0.8rem 0;
+  border-block: 1px solid #ada78e;
+}
+
+summary, button {
+  cursor: pointer;
+}
+
+button {
+  border: 0;
+  border-radius: 0.45rem;
+  padding: 0.65rem 1rem;
+  background: #245637;
+  color: #fff;
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid #a23e09;
+  outline-offset: 3px;
+}
+
+.painel {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+#placar {
+  font-weight: 650;
+}
+
+#tabuleiro {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.carta {
+  min-height: 4.2rem;
+  padding: 0.25rem;
+  background: #704124;
+  font-weight: 700;
+}
+
+.carta.aberta {
+  background: #ffe0a8;
+  color: #342518;
+}
+
+.carta.par {
+  background: #c6e1bb;
+  color: #15432b;
+}
+
+@media (max-width: 30rem) {
+  #tabuleiro {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
