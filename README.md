@@ -15,3 +15,7 @@ Use o mouse, toque na tela ou navegue com **Tab** e selecione com **Enter**. O b
 ## Como executar localmente
 
 Baixe e extraia o repositório e abra `index.html` no navegador. Não é necessário instalar dependências. O layout fica em `css/estilo.css` e a lógica da partida em `js/jogo.js`.
+
+## Uso de inteligência artificial
+A IA foi utilizada para auxiliar na organização do README, escolha de cores, tamanhos no css. No reinício, foi usado replaceChildren() para limpar as cartas antes de montar um novo tabuleiro. Preferi esse método a textContent = "" porque ele expressa diretamente a remoção dos elementos HTML; ambos funcionariam, e não fiz uma comparação de desempenho.
+obs.: foi a IA que me apresentou essa chamada quando enviei o código pra ela limpar e ver se tem erro de sintaxe ou ortográfico 
